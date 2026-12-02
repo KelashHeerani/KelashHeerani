@@ -6,3 +6,5 @@
   <img src="https://github-readme-stats-3t9d.vercel.app/api?username=KelashHeerani&show_icons=true&hide_rank=true&bg_color=0A101F&title_color=22D3EE&text_color=E2E8F0&icon_color=10B981&border_color=22D3EE" width="49%" alt="GitHub stats">
   <img src="https://github-readme-stats-3t9d.vercel.app/api/top-langs/?username=KelashHeerani&layout=compact&bg_color=0A101F&title_color=22D3EE&text_color=E2E8F0&border_color=22D3EE" width="49%" alt="Top languages">
 </p>
+
+<img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/output/snake-dark.svg" width="100%" alt="Contribution snake">

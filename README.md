@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/dark.svg" width="100%" alt="Kelash Heerani profile banner">
+<img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/dark.svg?v=2" width="100%" alt="Kelash Heerani profile banner">
 
 <img src="https://streak-stats.demolab.com?user=KelashHeerani&background=0A101F&border=22D3EE&stroke=22D3EE&ring=22D3EE&fire=10B981&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=94A3B8" width="100%" alt="GitHub streak">
 
@@ -8,3 +8,8 @@
 </p>
 
 <img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/output/snake-dark.svg" width="100%" alt="Contribution snake">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kelash-heerani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="mailto:heeranikelash1@gmail.com"><img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"></a>
+</p>

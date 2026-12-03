@@ -15,3 +15,4 @@
   <a href="https://www.upwork.com/freelancers/kelashh"><img src="https://img.shields.io/badge/Upwork-0A101F?style=for-the-badge&logo=upwork&logoColor=14A800" alt="Upwork"></a>
 </p>
 
+<p align="center"><a href="https://kelashheerani.github.io/KelashHeerani/idcard.html"><b>👆 Grab my ID card (interactive)</b></a></p>

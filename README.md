@@ -4,7 +4,7 @@
 
 <a href="https://kelashheerani.github.io/KelashHeerani/stack.html"><img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/stack.svg?v=6" width="100%" alt="Tech stack"></a>
 
-<a href="https://kelashheerani.github.io/KelashHeerani/idcard.html"><img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/projects.svg?v=6" width="100%" alt="Developer ID and projects"></a>
+<a href="https://kelashheerani.github.io/KelashHeerani/idcard.html"><img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/projects.svg?v=7" width="100%" alt="Developer ID and projects"></a>
 
 <img src="https://raw.githubusercontent.com/KelashHeerani/KelashHeerani/main/connect.svg?v=6" width="100%" alt="Let's connect">
 
